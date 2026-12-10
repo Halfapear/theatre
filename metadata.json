@@ -1,0 +1,6 @@
+{
+  "name": "Theatre Atlas · 看戏地图与课程排期",
+  "description": "交互式全球剧场地图（伦敦、慕尼黑、米兰、巴黎、纽约、东京）、《马戏之王》巡演专题地图，以及2027年牛津伍斯特学院课程与伦敦西区演出排期规划器。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
