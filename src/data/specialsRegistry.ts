@@ -6,9 +6,9 @@ import type {
 import { SHOWMAN_STOPS } from './theatresData';
 
 export const SPECIAL_ART_ASSETS = {
-  showman: '/src/assets/images/showman_velvet_marquee_1796886798007.jpg',
-  hamilton: '/src/assets/images/hamilton_broadside_stage_1796886800961.jpg',
-  oxford: '/src/assets/images/oxford_worcester_quad_1796886800442.jpg',
+  showman: './src/assets/images/showman_velvet_marquee_1796886798007.jpg',
+  hamilton: './src/assets/images/hamilton_broadside_stage_1796886800961.jpg',
+  oxford: './src/assets/images/oxford_worcester_quad_1796886800442.jpg',
 } as const;
 
 export const THEME_PRESETS: Record<string, SpecialThemeTokens> = {
